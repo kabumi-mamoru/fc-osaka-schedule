@@ -1,0 +1,347 @@
+{
+  "season": "2026/27",
+  "matches": [
+    {
+      "round": "第01節",
+      "ha": "AWAY",
+      "date": "08/08(土)",
+      "opponent": "vs.ガイナーレ鳥取",
+      "kickoff": "19:00",
+      "venue": "Axisバードスタジアム",
+      "score": "1-1"
+    },
+    {
+      "round": "第02節",
+      "ha": "HOME",
+      "date": "08/16(日)",
+      "opponent": "vs.AC長野パルセイロ",
+      "kickoff": "18:00",
+      "venue": null,
+      "score": "4-2"
+    },
+    {
+      "round": "第03節",
+      "ha": "HOME",
+      "date": "08/22(土)",
+      "opponent": "vs.FC琉球",
+      "kickoff": "18:00",
+      "venue": "ミクニワールドスタジアム北九州",
+      "score": "2-2"
+    },
+    {
+      "round": "第04節",
+      "ha": "AWAY",
+      "date": "08/30(日)",
+      "opponent": "vs.レノファ山口FC",
+      "kickoff": "19:00",
+      "venue": "維新みらいふスタジアム",
+      "score": "0-0"
+    },
+    {
+      "round": "第05節",
+      "ha": "AWAY",
+      "date": "09/05(土)",
+      "opponent": "vs.松本山雅FC",
+      "kickoff": "18:00",
+      "venue": "サンプロ アルウィン",
+      "score": "0-0"
+    },
+    {
+      "round": "第06節",
+      "ha": "HOME",
+      "date": "09/14(月)",
+      "opponent": "vs.愛媛FC",
+      "kickoff": "19:00",
+      "venue": null,
+      "score": "2-1"
+    },
+    {
+      "round": "第07節",
+      "ha": "HOME",
+      "date": "09/18(金)",
+      "opponent": "vs.福島ユナイテッドFC",
+      "kickoff": "19:00",
+      "venue": null,
+      "score": "4-1"
+    },
+    {
+      "round": "第08節",
+      "ha": "AWAY",
+      "date": "09/26(土)",
+      "opponent": "vs.高知ユナイテッドSC",
+      "kickoff": "17:00",
+      "venue": "高知県立春野総合運動公園陸上競技場",
+      "score": "4-0"
+    },
+    {
+      "round": "第09節",
+      "ha": "AWAY",
+      "date": "10/03(土)",
+      "opponent": "vs.SC相模原",
+      "kickoff": "17:00",
+      "venue": "相模原ギオンスタジアム",
+      "score": "0-1"
+    },
+    {
+      "round": "第10節",
+      "ha": "HOME",
+      "date": "10/09(金)",
+      "opponent": "vs.ツエーゲン金沢",
+      "kickoff": "19:00",
+      "venue": "たけびしスタジアム京都",
+      "score": "1-1"
+    },
+    {
+      "round": "第11節",
+      "ha": "AWAY",
+      "date": "10/17(土)",
+      "opponent": "vs.ギラヴァンツ北九州",
+      "kickoff": "14:00",
+      "venue": "ミクニワールドスタジアム北九州",
+      "score": "1-3"
+    },
+    {
+      "round": "第12節",
+      "ha": "HOME",
+      "date": "10/21(水)",
+      "opponent": "vs.奈良クラブ",
+      "kickoff": "19:00",
+      "venue": null,
+      "score": "2-0"
+    },
+    {
+      "round": "第13節",
+      "ha": "HOME",
+      "date": "10/24(土)",
+      "opponent": "vs.鹿児島ユナイテッドFC",
+      "kickoff": "14:00",
+      "venue": null,
+      "score": "2-1"
+    },
+    {
+      "round": "第14節",
+      "ha": "AWAY",
+      "date": "10/31(土)",
+      "opponent": "vs.FC岐阜",
+      "kickoff": "14:00",
+      "venue": "岐阜メモリアルセンター長良川競技場",
+      "score": "0-1"
+    },
+    {
+      "round": "第15節",
+      "ha": "HOME",
+      "date": "11/04(水)",
+      "opponent": "vs.ロアッソ熊本",
+      "kickoff": "14:00",
+      "venue": "万博記念競技場",
+      "score": "2-1"
+    },
+    {
+      "round": "第16節",
+      "ha": "AWAY",
+      "date": "11/07(土)",
+      "opponent": "vs.ザスパ群馬",
+      "kickoff": "14:00",
+      "venue": "正田醤油スタジアム群馬",
+      "score": "2-1"
+    },
+    {
+      "round": "第17節",
+      "ha": "AWAY",
+      "date": "11/15(日)",
+      "opponent": "vs.レイラック滋賀FC",
+      "kickoff": "18:00",
+      "venue": "平和堂HATOスタジアム",
+      "score": "1-1"
+    },
+    {
+      "round": "第18節",
+      "ha": "HOME",
+      "date": "11/22(日)",
+      "opponent": "vs.カマタマーレ讃岐",
+      "kickoff": "15:00",
+      "venue": null,
+      "score": "3-0"
+    },
+    {
+      "round": "第19節",
+      "ha": "HOME",
+      "date": "11/25(水)",
+      "opponent": "vs.栃木SC",
+      "kickoff": "19:00",
+      "venue": null,
+      "score": "1-0"
+    },
+    {
+      "round": "第20節",
+      "ha": "AWAY",
+      "date": "11/29(日)",
+      "opponent": "vs.ロアッソ熊本",
+      "kickoff": "13:00",
+      "venue": "えがお健康スタジアム",
+      "score": "3-1"
+    },
+    {
+      "round": "第21節",
+      "ha": "AWAY",
+      "date": "12/06(日)",
+      "opponent": "vs.奈良クラブ",
+      "kickoff": "14:00",
+      "venue": "ロートフィールド奈良",
+      "score": "2-2"
+    },
+    {
+      "round": "第22節",
+      "ha": "HOME",
+      "date": "12/12(土)",
+      "opponent": "vs.SC相模原",
+      "kickoff": "15:00",
+      "venue": "BASICスタジアム東員",
+      "score": "1-1"
+    },
+    {
+      "round": "第23節",
+      "ha": "HOME",
+      "date": "02/20(土)",
+      "opponent": "vs.ギラヴァンツ北九州",
+      "kickoff": "14:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第24節",
+      "ha": "AWAY",
+      "date": "02/28(日)",
+      "opponent": "vs.カマタマーレ讃岐",
+      "kickoff": "14:00",
+      "venue": "四国化成MEGLIOスタジアム",
+      "score": null
+    },
+    {
+      "round": "第25節",
+      "ha": "HOME",
+      "date": "03/06(土)",
+      "opponent": "vs.レノファ山口FC",
+      "kickoff": "14:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第26節",
+      "ha": "AWAY",
+      "date": "03/13(土)",
+      "opponent": "vs.FC琉球",
+      "kickoff": "15:00",
+      "venue": "沖縄県総合運動公園陸上競技場",
+      "score": null
+    },
+    {
+      "round": "第27節",
+      "ha": "AWAY",
+      "date": "03/17(水)",
+      "opponent": "vs.福島ユナイテッド",
+      "kickoff": "19:00",
+      "venue": "とうほう・みんなのスタジアム",
+      "score": null
+    },
+    {
+      "round": "第28節",
+      "ha": "HOME",
+      "date": "03/21(日)",
+      "opponent": "vs.ザスパ群馬",
+      "kickoff": "15:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第29節",
+      "ha": "AWAY",
+      "date": "03/28(日)",
+      "opponent": "vs.栃木SC",
+      "kickoff": "14:00",
+      "venue": "カンセキスタジアムとちぎ",
+      "score": null
+    },
+    {
+      "round": "第30節",
+      "ha": "HOME",
+      "date": "04/04(日)",
+      "opponent": "vs.レイラック滋賀FC",
+      "kickoff": "15:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第31節",
+      "ha": "AWAY",
+      "date": "04/11(日)",
+      "opponent": "vs.鹿児島ユナイテッドFC",
+      "kickoff": "13:00",
+      "venue": "白波スタジアム",
+      "score": null
+    },
+    {
+      "round": "第32節",
+      "ha": "HOME",
+      "date": "04/19(月)",
+      "opponent": "vs.ガイナーレ鳥取",
+      "kickoff": "19:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第33節",
+      "ha": "AWAY",
+      "date": "04/24(土)",
+      "opponent": "vs.ツエーゲン金沢",
+      "kickoff": "18:00",
+      "venue": "金沢ゴーゴーカレースタジアム",
+      "score": null
+    },
+    {
+      "round": "第34節",
+      "ha": "HOME",
+      "date": "04/29(木)",
+      "opponent": "vs.松本山雅FC",
+      "kickoff": "14:00",
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第35節",
+      "ha": "AWAY",
+      "date": "05/04(火)",
+      "opponent": "vs.愛媛FC",
+      "kickoff": "16:00",
+      "venue": "ニンジニアスタジアム",
+      "score": null
+    },
+    {
+      "round": "第36節",
+      "ha": "HOME",
+      "date": "05/09(日)",
+      "opponent": "vs.FC岐阜",
+      "kickoff": null,
+      "venue": null,
+      "score": null
+    },
+    {
+      "round": "第37節",
+      "ha": "AWAY",
+      "date": "05/16(日)",
+      "opponent": "vs.AC長野パルセイロ",
+      "kickoff": "14:00",
+      "venue": "サンプロ アルウィン",
+      "score": null
+    },
+    {
+      "round": "第38節",
+      "ha": "HOME",
+      "date": "05/23(日)",
+      "opponent": "vs.高知ユナイテッドSC",
+      "kickoff": "15:00",
+      "venue": null,
+      "score": null
+    }
+  ]
+}
