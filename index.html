@@ -445,467 +445,140 @@
     </div>
 
     <script>
-      // [節, H/A, 日付1, 日付2orNull, 対戦相手, KO時間orNull, 会場(AWAYは相手ホーム/HOMEは通常null・変更時のみ指定), スコアorNull(FC大阪側が先 例:"2-1")]
-      const DATA = [
-        [
-          "第01節",
-          "AWAY",
-          "08/08(土)",
-          null,
-          "vs.ガイナーレ鳥取",
-          "19:00",
-          "Axisバードスタジアム",
-          "1-1",
-        ],
-        [
-          "第02節",
-          "HOME",
-          "08/16(日)",
-          null,
-          "vs.AC長野パルセイロ",
-          "18:00",
-          null,
-          "4-2",
-        ],
-        [
-          "第03節",
-          "HOME",
-          "08/22(土)",
-          null,
-          "vs.FC琉球",
-          "18:00",
-          "ミクニワールドスタジアム北九州",
-          "2-2",
-        ],
-        [
-          "第04節",
-          "AWAY",
-          "08/30(日)",
-          null,
-          "vs.レノファ山口FC",
-          "19:00",
-          "維新みらいふスタジアム",
-          "0-0",
-        ],
-        [
-          "第05節",
-          "AWAY",
-          "09/05(土)",
-          null,
-          "vs.松本山雅FC",
-          "18:00",
-          "サンプロ アルウィン",
-          "0-0",
-        ],
-        [
-          "第06節",
-          "HOME",
-          "09/14(月)",
-          null,
-          "vs.愛媛FC",
-          "19:00",
-          null,
-          "2-1",
-        ],
-        [
-          "第07節",
-          "HOME",
-          "09/18(金)",
-          null,
-          "vs.福島ユナイテッドFC",
-          "19:00",
-          null,
-          "4-1",
-        ],
-        [
-          "第08節",
-          "AWAY",
-          "09/26(土)",
-          null,
-          "vs.高知ユナイテッドSC",
-          "17:00",
-          "高知県立春野総合運動公園陸上競技場",
-          "4-0",
-        ],
-        [
-          "第09節",
-          "AWAY",
-          "10/03(土)",
-          null,
-          "vs.SC相模原",
-          "17:00",
-          "相模原ギオンスタジアム",
-          "0-1",
-        ],
-        [
-          "第10節",
-          "HOME",
-          "10/09(金)",
-          null,
-          "vs.ツエーゲン金沢",
-          "19:00",
-          "たけびしスタジアム京都",
-          "1-1",
-        ],
-        [
-          "第11節",
-          "AWAY",
-          "10/17(土)",
-          null,
-          "vs.ギラヴァンツ北九州",
-          "14:00",
-          "ミクニワールドスタジアム北九州",
-          "1-3",
-        ],
-        [
-          "第12節",
-          "HOME",
-          "10/21(水)",
-          null,
-          "vs.奈良クラブ",
-          "19:00",
-          null,
-          "2-0",
-        ],
-        [
-          "第13節",
-          "HOME",
-          "10/24(土)",
-          null,
-          "vs.鹿児島ユナイテッドFC",
-          "14:00",
-          null,
-          "2-1",
-        ],
-        [
-          "第14節",
-          "AWAY",
-          "10/31(土)",
-          null,
-          "vs.FC岐阜",
-          "14:00",
-          "岐阜メモリアルセンター長良川競技場",
-          "0-1",
-        ],
-        [
-          "第15節",
-          "HOME",
-          "11/04(水)",
-          null,
-          "vs.ロアッソ熊本",
-          "14:00",
-          "万博記念競技場",
-          "2-1",
-        ],
-        [
-          "第16節",
-          "AWAY",
-          "11/07(土)",
-          null,
-          "vs.ザスパ群馬",
-          "14:00",
-          "正田醤油スタジアム群馬",
-          "2-1",
-        ],
-        [
-          "第17節",
-          "AWAY",
-          "11/15(日)",
-          null,
-          "vs.レイラック滋賀FC",
-          "18:00",
-          "平和堂HATOスタジアム",
-          "1-1",
-        ],
-        [
-          "第18節",
-          "HOME",
-          "11/22(日)",
-          null,
-          "vs.カマタマーレ讃岐",
-          "15:00",
-          null,
-          "3-0",
-        ],
-        [
-          "第19節",
-          "HOME",
-          "11/25(水)",
-          null,
-          "vs.栃木SC",
-          "19:00",
-          null,
-          "1-0",
-        ],
-        [
-          "第20節",
-          "AWAY",
-          "11/29(日)",
-          null,
-          "vs.ロアッソ熊本",
-          "13:00",
-          "えがお健康スタジアム",
-          "3-1",
-        ],
-        [
-          "第21節",
-          "AWAY",
-          "12/06(日)",
-          null,
-          "vs.奈良クラブ",
-          "14:00",
-          "ロートフィールド奈良",
-          "2-2",
-        ],
-        [
-          "第22節",
-          "HOME",
-          "12/12(土)",
-          null,
-          "vs.SC相模原",
-          "15:00",
-          "BASICスタジアム東員",
-          "1-1",
-        ],
-        [
-          "第23節",
-          "HOME",
-          "02/20(土)",
-          null,
-          "vs.ギラヴァンツ北九州",
-          "14:00",
-          null,
-          null,
-        ],
-        [
-          "第24節",
-          "AWAY",
-          "02/28(日)",
-          null,
-          "vs.カマタマーレ讃岐",
-          "14:00",
-          "四国化成MEGLIOスタジアム",
-          null,
-        ],
-        [
-          "第25節",
-          "HOME",
-          "03/06(土)",
-          null,
-          "vs.レノファ山口FC",
-          "14:00",
-          null,
-          null,
-        ],
-        [
-          "第26節",
-          "AWAY",
-          "03/13(土)",
-          null,
-          "vs.FC琉球",
-          "15:00",
-          "沖縄県総合運動公園陸上競技場",
-          null,
-        ],
-        [
-          "第27節",
-          "AWAY",
-          "03/17(水)",
-          null,
-          "vs.福島ユナイテッド",
-          "19:00",
-          "とうほう・みんなのスタジアム",
-          null,
-        ],
-        [
-          "第28節",
-          "HOME",
-          "03/21(日)",
-          null,
-          "vs.ザスパ群馬",
-          "15:00",
-          null,
-          null,
-        ],
-        [
-          "第29節",
-          "AWAY",
-          "03/28(日)",
-          null,
-          "vs.栃木SC",
-          "14:00",
-          "カンセキスタジアムとちぎ",
-          null,
-        ],
-        [
-          "第30節",
-          "HOME",
-          "04/04(日)",
-          null,
-          "vs.レイラック滋賀FC",
-          "15:00",
-          null,
-          null,
-        ],
-        [
-          "第31節",
-          "AWAY",
-          "04/11(日)",
-          null,
-          "vs.鹿児島ユナイテッドFC",
-          "13:00",
-          "白波スタジアム",
-          null,
-        ],
-        [
-          "第32節",
-          "HOME",
-          "04/19(月)",
-          null,
-          "vs.ガイナーレ鳥取",
-          "19:00",
-          null,
-          null,
-        ],
-        [
-          "第33節",
-          "AWAY",
-          "04/24(土)",
-          null,
-          "vs.ツエーゲン金沢",
-          "18:00",
-          "金沢ゴーゴーカレースタジアム",
-          null,
-        ],
-        [
-          "第34節",
-          "HOME",
-          "04/29(木)",
-          null,
-          "vs.松本山雅FC",
-          "14:00",
-          null,
-          null,
-        ],
-        [
-          "第35節",
-          "AWAY",
-          "05/04(火)",
-          null,
-          "vs.愛媛FC",
-          "16:00",
-          "ニンジニアスタジアム",
-          null,
-        ],
-        ["第36節", "HOME", "05/09(日)", null, "vs.FC岐阜", null, null, null],
-        [
-          "第37節",
-          "AWAY",
-          "05/16(日)",
-          null,
-          "vs.AC長野パルセイロ",
-          "14:00",
-          "サンプロ アルウィン",
-          null,
-        ],
-        [
-          "第38節",
-          "HOME",
-          "05/23(日)",
-          null,
-          "vs.高知ユナイテッドSC",
-          "15:00",
-          null,
-          null,
-        ],
-      ];
-
+      // 試合データは schedule.json で管理する
+      // matches[]: { round, ha("HOME"/"AWAY"), date, opponent, kickoff, venue, score("FC大阪側-相手" 例:"2-1") }
+      // date: "08/08(土)" / 複数候補日は "08/08(土) or 08/09(日)" / 未定は "未定"
       const RES_LABEL = { w: "勝", d: "分", l: "負" };
+
+      // HTML に埋め込む文字列をエスケープする
+      function esc(v) {
+        return String(v ?? "").replace(/[&<>"']/g, (c) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+        })[c]);
+      }
+
       function parseScore(s) {
-        if (!s) return null;
+        if (typeof s !== "string" || !/^\d{1,2}-\d{1,2}$/.test(s)) return null;
         const [a, b] = s.split("-").map(Number);
         return { a, b, r: a > b ? "w" : a < b ? "l" : "d" };
       }
 
-      // 成績集計 & 次の試合
-      const cnt = { w: 0, d: 0, l: 0 };
-      let played = 0;
-      DATA.forEach((r) => {
-        const p = parseScore(r[7]);
-        if (p) {
-          cnt[p.r]++;
-          played++;
-        }
-      });
-      const nextRow = DATA.find((r) => !r[7]);
-      document.getElementById("record").innerHTML =
-        `<b>${cnt.w}</b>勝 <b>${cnt.d}</b>分 <b>${cnt.l}</b>敗 ｜ <span class="pt">勝点 <b>${cnt.w * 3 + cnt.d}</b></span> ｜ ${played}/${DATA.length}節`;
+      // date を [日付1, 日付2orNull] に分解("A or B" 形式に対応)
+      function splitDate(date) {
+        const parts = date.trim().split(/\s*or\s*/i).filter(Boolean);
+        return [parts[0] || "未定", parts[1] || null];
+      }
+
+      // JSON の 1 試合分を検証し、配列形式 [節, H/A, 日付1, 日付2, 相手, KO, 会場, スコア] に変換
+      function toRow(m) {
+        if (!m || typeof m !== "object") return null;
+        if (m.ha !== "HOME" && m.ha !== "AWAY") return null;
+        if (typeof m.round !== "string" || typeof m.date !== "string") return null;
+        if (typeof m.opponent !== "string") return null;
+        const [d1, d2] = splitDate(m.date);
+        return [m.round, m.ha, d1, d2, m.opponent,
+                m.kickoff || null, m.venue || null, m.score || null];
+      }
 
       function getMonth(d) {
         const m = d.match(/^(\d{2})\//);
-        return m ? m[1] + "月" : "";
+        return m ? m[1] + "月" : "日程未定";
       }
 
-      // 月グループ化
-      const groups = new Map();
-      DATA.forEach((row) => {
-        const mo = getMonth(row[2]);
-        if (!groups.has(mo)) groups.set(mo, []);
-        groups.get(mo).push(row);
-      });
+      function render(DATA) {
+        // 成績集計 & 次の試合
+        const cnt = { w: 0, d: 0, l: 0 };
+        let played = 0;
+        DATA.forEach((r) => {
+          const p = parseScore(r[7]);
+          if (p) {
+            cnt[p.r]++;
+            played++;
+          }
+        });
+        const nextRow = DATA.find((r) => !parseScore(r[7]));
+        document.getElementById("record").innerHTML =
+          `<b>${cnt.w}</b>勝 <b>${cnt.d}</b>分 <b>${cnt.l}</b>敗 ｜ <span class="pt">勝点 <b>${cnt.w * 3 + cnt.d}</b></span> ｜ ${played}/${DATA.length}節`;
 
-      const sched = document.getElementById("sched");
-
-      groups.forEach((rows, mo) => {
-        const block = document.createElement("div");
-        block.className = "month-block";
-
-        const hd = document.createElement("div");
-        hd.className = "month-hd";
-        hd.textContent = "── " + mo;
-        block.appendChild(hd);
-
-        rows.forEach((row) => {
-          const [num, ha, d1, d2, opp, time, venue, score] = row;
-          const p = parseScore(score);
-          const tag = p
-            ? `<span class="result"><span class="res-badge ${p.r}">${RES_LABEL[p.r]}</span><span class="res-score">${p.a}-${p.b}</span></span>`
-            : row === nextRow
-              ? '<span class="next-pill">NEXT</span>'
-              : "";
-          const isH = ha === "HOME";
-          const cls = isH ? "h" : "a";
-          const numOnly = num.replace("第", "").replace("節", "");
-          const teamName = opp.replace("vs.", "");
-          const stadium = venue || "";
-
-          const card = document.createElement("div");
-          card.className = `card ${cls}${p ? " done" : ""}${row === nextRow ? " next" : ""}`;
-          card.innerHTML = `
-      <div class="card-bar"></div>
-      <div class="card-inner">
-        <div class="card-meta">
-          <div class="node-label">第</div>
-          <div class="node-num">${numOnly}</div>
-          <div class="node-label">節</div>
-          <div class="ha ${cls}">${ha}</div>
-        </div>
-        <div class="vsep"></div>
-        <div class="card-date">
-          <div class="d1">${d1}</div>
-          ${d2 ? `<div class="d2-row"><span class="d-or">or</span><span class="d2">${d2}</span></div>` : ""}
-          ${time ? `<div class="d-time">🕐 ${time} KO</div>` : ""}
-        </div>
-        <div class="card-opp">
-          <div class="opp-name">${opp}</div>${tag}
-          ${stadium ? `<a class="card-stadium" href="https://www.google.com/maps/search/${encodeURIComponent(stadium)}" target="_blank" rel="noopener">📍 ${stadium}</a>` : ""}
-        </div>
-      </div>`;
-          block.appendChild(card);
+        // 月グループ化(節の順のまま、月が変わったら新しいブロック)
+        const groups = [];
+        DATA.forEach((row) => {
+          const mo = getMonth(row[2]);
+          const last = groups[groups.length - 1];
+          if (last && last.mo === mo) last.rows.push(row);
+          else groups.push({ mo, rows: [row] });
         });
 
-        sched.appendChild(block);
-      });
+        const sched = document.getElementById("sched");
+
+        groups.forEach(({ rows, mo }) => {
+          const block = document.createElement("div");
+          block.className = "month-block";
+
+          const hd = document.createElement("div");
+          hd.className = "month-hd";
+          hd.textContent = "── " + mo;
+          block.appendChild(hd);
+
+          rows.forEach((row) => {
+            const [num, ha, d1, d2, opp, time, venue, score] = row;
+            const p = parseScore(score);
+            const tag = p
+              ? `<span class="result"><span class="res-badge ${p.r}">${RES_LABEL[p.r]}</span><span class="res-score">${p.a}-${p.b}</span></span>`
+              : row === nextRow
+                ? '<span class="next-pill">NEXT</span>'
+                : "";
+            const isH = ha === "HOME";
+            const cls = isH ? "h" : "a";
+            const numOnly = num.replace("第", "").replace("節", "");
+            const stadium = venue || "";
+
+            const card = document.createElement("div");
+            card.className = `card ${cls}${p ? " done" : ""}${row === nextRow ? " next" : ""}`;
+            card.innerHTML = `
+        <div class="card-bar"></div>
+        <div class="card-inner">
+          <div class="card-meta">
+            <div class="node-label">第</div>
+            <div class="node-num">${esc(numOnly)}</div>
+            <div class="node-label">節</div>
+            <div class="ha ${cls}">${esc(ha)}</div>
+          </div>
+          <div class="vsep"></div>
+          <div class="card-date">
+            <div class="d1">${esc(d1)}</div>
+            ${d2 ? `<div class="d2-row"><span class="d-or">or</span><span class="d2">${esc(d2)}</span></div>` : ""}
+            ${time ? `<div class="d-time">🕐 ${esc(time)} KO</div>` : ""}
+          </div>
+          <div class="card-opp">
+            <div class="opp-name">${esc(opp)}</div>${tag}
+            ${stadium ? `<a class="card-stadium" href="https://www.google.com/maps/search/${encodeURIComponent(stadium)}" target="_blank" rel="noopener">📍 ${esc(stadium)}</a>` : ""}
+          </div>
+        </div>`;
+            block.appendChild(card);
+          });
+
+          sched.appendChild(block);
+        });
+      }
+
+      // schedule.json を読み込んで描画
+      fetch("schedule.json", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then((json) => {
+          const list = Array.isArray(json?.matches) ? json.matches : [];
+          const rows = list.map(toRow).filter(Boolean);
+          if (rows.length === 0) throw new Error("試合データがありません");
+          render(rows);
+        })
+        .catch((err) => {
+          console.error(err);
+          document.getElementById("sched").innerHTML =
+            '<p style="color:#a8c0e0;padding:20px;font-size:12px;">日程データを読み込めませんでした。</p>';
+        });
     </script>
   </body>
 </html>
